@@ -74,7 +74,5 @@ A high-performance, in-memory **Pharmacy Management System** written in C. This 
 
 *Where $n$ is the total number of unique medications and $k$ is the number of batches for a medication.*
 
----
 
-## 📄 License
-This project is licensed under the MIT License - see the `LICENSE` file for details.
+
