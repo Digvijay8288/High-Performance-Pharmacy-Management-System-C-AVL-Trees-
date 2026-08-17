@@ -1,0 +1,14 @@
+# Executables
+pharmacy_system
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# IDE & Editor folders
+.vscode/
+.idea/
+*.swp
+*.DS_Store
